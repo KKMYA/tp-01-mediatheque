@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [eseid:main]
+    branches: [main]
   pull_request:
-    branches: [eseid:main]
+    branches: [main]
 
 jobs:
   tests-unitaires:
