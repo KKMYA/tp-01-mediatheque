@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [eseid:main]
+    branches: [main]
   pull_request:
-    branches: [eseid:main]
+    branches: [main]
 
 jobs:
   tests-unitaires:
@@ -19,6 +19,6 @@ jobs:
           distribution: 'temurin'
           java-version: 21
 
-      # Enfin, lancer les tests unitaires
+      # Enfin, lancer les tests unitaires z
       - name: Tests unitaires
-        run:  .\mvnw.cmd test  
+        run:  mvn clean test 
