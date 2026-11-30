@@ -21,4 +21,4 @@ jobs:
 
       # Enfin, lancer les tests unitaires z
       - name: Tests unitaires
-        run:  .\mvnw.cmd test  
+        run:  mvn clean test 
