@@ -12,9 +12,6 @@ jobs:
     steps:
       # Le runner démarre vide : il faut d'abord y récupérer le code du dépôt
       - uses: actions/checkout@v7
-        with:
-          path: ~/.m2/wrapper/dists
-          key: ${{ runner.os }}-maven-wrapper-${{ hashFiles('.mvn/wrapper/maven-wrapper.properties') }}
 
       # Puis installer le JDK
       - uses: actions/setup-java@v6
@@ -25,4 +22,4 @@ jobs:
 
       # Enfin, lancer les tests unitaires
       - name: Tests unitaires
-        run:  .\mvnw clean verify
+        run:  mvn clean verify
