@@ -19,6 +19,6 @@ jobs:
           distribution: 'temurin'
           java-version: 21
 
-      # Enfin, lancer les tests unitaires z
+      # Enfin, lancer les tests unitaires
       - name: Tests unitaires
         run:  .\mvnw clean verify
